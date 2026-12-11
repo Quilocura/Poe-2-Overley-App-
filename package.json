@@ -1,0 +1,30 @@
+{
+  "name": "poe2-companion",
+  "productName": "PoE2 Companion",
+  "version": "1.3.1",
+  "private": true,
+  "type": "module",
+  "main": "overlay/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "sync": "npx cap sync android",
+    "apk": "npm run build && npx cap sync android && cd android && gradlew assembleDebug",
+    "agent": "node pc-agent.js",
+    "overlay": "electron .",
+    "app": "node scripts/start-overlay.mjs",
+    "exe": "node scripts/build-exe.mjs",
+    "setup": "node scripts/setup-config.mjs"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.2.0",
+    "@capacitor/core": "^6.2.0",
+    "ws": "^8.23.1"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.2.0",
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.6.1",
+    "vite": "^6.3.0"
+  }
+}

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self' file:; style-src 'self' 'unsafe-inline' file:; img-src 'self' data:; connect-src ws://127.0.0.1:8766 ws://localhost:8766" />
+    <title>PoE2 Companion Overlay</title>
+    <link rel="stylesheet" href="./overlay.css" />
+  </head>
+  <body>
+    <div class="panel">
+      <header class="titlebar">
+        <div class="brand">
+          <span class="logo">P2</span>
+          <div>
+            <div class="brand-name">Companion</div>
+            <div class="brand-sub">overlay do PC</div>
+          </div>
+        </div>
+        <div class="win-actions">
+          <button class="win-btn" data-win="min" title="Minimizar para a barra de tarefas">–</button>
+          <button class="win-btn danger" data-win="close" title="Fechar">×</button>
+        </div>
+      </header>
+
+      <div class="statusbar">
+        <span class="dot" id="connDot"></span>
+        <span id="connText">Agente offline</span>
+        <span class="spacer"></span>
+        <span id="charText" class="char"></span>
+      </div>
+
+      <nav class="tabs">
+        <button class="tab on" data-tab="market">Mercado</button>
+        <button class="tab" data-tab="map">Mapa</button>
+        <button class="tab" data-tab="campaign">Campanha</button>
+      </nav>
+
+      <main class="view" id="view"></main>
+
+      <footer class="footer">
+        <span>Ctrl+E cota item · F8 analisa mapa</span>
+        <span id="lastPc">—</span>
+      </footer>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="./campaign-data.js"></script>
+    <script src="./quest-rules.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

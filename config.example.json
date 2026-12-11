@@ -1,0 +1,8 @@
+{
+  "account": "",
+  "character": "NomeDoSeuPersonagem",
+  "token": "TOKEN_OAUTH_DA_API_DA_GGG",
+  "pollMs": 30000,
+  "port": 8766,
+  "league": "Standard"
+}
